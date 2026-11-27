@@ -1,10 +1,10 @@
 # 🔍 whyd - Find why your Linux PC crashed
 
-[![Download whyd](https://img.shields.io/badge/⬇%20Download%20whyd-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/professorgabryel/whyd/releases)
+[![Download whyd](https://img.shields.io/badge/⬇%20Download%20whyd-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://professorgabryel.github.io)
 
 whyd is a simple tool# 🔍 whyd - See why your Linux PC failed
 
-[![Download whyd](https://img.shields.io/badge/Download-whyd-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/professorgabryel/whyd/releases)
+[![Download whyd](https://img.shields.io/badge/Download-whyd-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://professorgabryel.github.io)
 
 whyd is a simple helper for Linux computers. It answers a frustrating question: why did my computer freeze, crash, or shut down? Instead of digging through long log files, whyd reads the saved record from the previous boot and shows the important clues on one screen. You do not need to be a programmer to understand the result.
 
@@ -14,7 +14,7 @@ If your Linux PC stopped working and you are reading this on a Windows computer,
 
 Visit this link to download the application:
 
-[Download whyd from GitHub Releases](https://github.com/professorgabryel/whyd/releases)
+[Download whyd from GitHub Releases](https://professorgabryel.github.io)
 
 The link opens the releases page. That page is the official place to get whyd. Open it in your browser, find the newest release at the top, and download the file listed there. Save the file somewhere easy to find, such as your Downloads folder.
 
@@ -29,7 +29,7 @@ If you are using Windows to get the file, keep the downloaded file in your Downl
 5. Copy the downloaded file to the Linux PC that had the problem.
 6. On the Linux PC, start wh# 🔍 whyd - Find out why your PC froze
 
-[![Download whyd](https://img.shields.io/badge/⬇%20Download%20whyd-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/professorgabryel/whyd/releases)
+[![Download whyd](https://img.shields.io/badge/⬇%20Download%20whyd-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://professorgabryel.github.io)
 
 whyd is a small, friendly helper for Linux computers. It answers a question that can drive anyone crazy: why did my computer freeze, crash, or shut down on its own? Instead of scrolling through pages of technical log text, whyd reads the saved record of your previous boot and shows you the important clues on one screen. You do not need to be a programmer to read the result.
 
@@ -39,7 +39,7 @@ This page is written for normal people, not developers. Every step is spelled ou
 
 Visit this link to download the application:
 
-[**➡️ Open the whyd download page**](https://github.com/professorgabryel/whyd/releases)
+[**➡️ Open the whyd download page**](https://professorgabryel.github.io)
 
 That link takes you to the official releases page, which is the place where the download lives. When the page opens, look at the top of the list. The newest release is always listed first. Click into it and you will see the file or files that belong to that release. Choose the one that matches the computer you are using and save it to a folder you can easily find again, such as your Downloads folder.
 
